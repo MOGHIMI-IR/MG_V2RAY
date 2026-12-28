@@ -505,3 +505,19 @@ a:hover .ui-icon,button:hover .ui-icon{transform:translateX(-2px)}
 a:focus-visible,button:focus-visible{
   outline-color:var(--signal-mint);
 }
+
+
+/* iOS beta file sits alongside Android downloads and keeps the unsigned status clear. */
+.ios-beta-card{
+  margin-top:18px;
+  border-color:rgba(143,211,244,.34);
+  background:
+    radial-gradient(ellipse at 92% 10%,rgba(143,211,244,.09),transparent 42%),
+    linear-gradient(135deg,#141b2d,#171827 58%,#121a27);
+}
+.ios-beta-card .download-file-label{color:#a9def3}
+.ios-beta-card .download-button{
+  background:linear-gradient(105deg,#c8efff,#8fd3f4);
+  color:#102031;
+}
+.ios-beta-note{border-color:rgba(143,211,244,.30)}

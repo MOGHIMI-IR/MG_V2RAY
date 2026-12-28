@@ -6,7 +6,7 @@
 
 **اپلیکیشن اندروید + کانفیگ‌های V2Ray + درخواست اتصال اختصاصی**
 
-[⬇️ دانلود مستقیم اپ اندروید · نسخه ۲.۰.۱۱](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.11_arm64-v8a.apk) · [🌐 ورود به سایت رسمی](https://moghimi-ir.github.io/MG_V2RAY/) · [📦 مخزن اپلیکیشن](https://github.com/MOGHIMI-IR/MOGHIMI-VPN)
+[⬇️ دانلود مستقیم اپ اندروید · نسخه ۲.۰.۱۲](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.12_arm64-v8a.apk) · [🌐 ورود به سایت رسمی](https://moghimi-ir.github.io/MG_V2RAY/) · [📦 مخزن اپلیکیشن](https://github.com/MOGHIMI-IR/MOGHIMI-VPN)
 
 </div>
 
@@ -14,16 +14,23 @@
 
 ## 📲 دانلود اپلیکیشن رسمی اندروید
 
-**Moghimi V2Ray · نسخه 2.0.11 Beta 164 · ARM64**  
-**Version Code: 4000164**
+**Moghimi V2Ray · نسخه 2.0.12 Beta 166 · ARM64**  
+**Version Code: 4000166**
 
 | دریافت | لینک |
 |---|---|
-| ⭐ دانلود مستقیم · Supabase | [دانلود APK نسخه ۲.۰.۱۱](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.11_arm64-v8a.apk) |
-| دانلود از GitHub | [دریافت APK از Release 164](https://github.com/MOGHIMI-IR/MOGHIMI-VPN/releases/tag/moghimi-beta-164) |
+| ⭐ دانلود مستقیم · Supabase | [دانلود APK نسخه ۲.۰.۱۲](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.12_arm64-v8a.apk) |
+| دانلود از GitHub | [دریافت APK از Release 166](https://github.com/MOGHIMI-IR/MOGHIMI-VPN/releases/tag/moghimi-beta-164) |
+| نسخهٔ قبلی | [دانلود مستقیم APK نسخه ۲.۰.۱۱](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.11_arm64-v8a.apk) |
 | سوابق نسخه‌ها | [مشاهده همه Releases](https://github.com/MOGHIMI-IR/MOGHIMI-VPN/releases) |
 
 این فایل برای دستگاه‌های اندرویدی با معماری **ARM64 / arm64-v8a** است. روی iPhone نصب نمی‌شود.
+
+## 📱 نسخهٔ آزمایشی iOS
+
+[مشاهده و دریافت بستهٔ بتای IPA در مخزن iOS](https://github.com/MOGHIMI-IR/MOGHIMI-IOS/releases)
+
+**مهم:** خروجی فعلی IPA unsigned است؛ مستقیماً روی آیفون نصب نمی‌شود و پیش از نصب باید با حساب Apple Developer مالک برنامه، قابلیت Network Extension و provisioning profile معتبر امضا شود. جزئیات در [راهنمای امضا](https://github.com/MOGHIMI-IR/MOGHIMI-IOS/blob/main/SIGNING.md) آمده است.
 
 ---
 
