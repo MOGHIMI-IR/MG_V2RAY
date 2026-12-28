@@ -20,7 +20,7 @@
 | دریافت | لینک |
 |---|---|
 | ⭐ دانلود مستقیم · Supabase | [دانلود APK نسخه ۲.۰.۱۲](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.12_arm64-v8a.apk) |
-| دانلود از GitHub | [دریافت APK از Release 166](https://github.com/MOGHIMI-IR/MOGHIMI-VPN/releases/tag/moghimi-beta-164) |
+| دانلود از GitHub | [دریافت APK از Release 166](https://github.com/MOGHIMI-IR/MOGHIMI-VPN/releases/tag/moghimi-beta-166) |
 | نسخهٔ قبلی | [دانلود مستقیم APK نسخه ۲.۰.۱۱](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.11_arm64-v8a.apk) |
 | سوابق نسخه‌ها | [مشاهده همه Releases](https://github.com/MOGHIMI-IR/MOGHIMI-VPN/releases) |
 
