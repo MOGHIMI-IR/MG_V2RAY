@@ -6,7 +6,7 @@
 
 **اپلیکیشن اندروید + کانفیگ‌های V2Ray + درخواست اتصال اختصاصی**
 
-[⬇️ دانلود مستقیم اپ اندروید · نسخه ۲.۰.۱۰](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.10_arm64-v8a.apk) · [🌐 ورود به سایت رسمی](https://moghimi-ir.github.io/MG_V2RAY/) · [📦 مخزن اپلیکیشن](https://github.com/MOGHIMI-IR/MOGHIMI-VPN)
+[⬇️ دانلود مستقیم اپ اندروید · نسخه ۲.۰.۱۰](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.11_arm64-v8a.apk) · [🌐 ورود به سایت رسمی](https://moghimi-ir.github.io/MG_V2RAY/) · [📦 مخزن اپلیکیشن](https://github.com/MOGHIMI-IR/MOGHIMI-VPN)
 
 </div>
 
@@ -14,13 +14,13 @@
 
 ## 📲 دانلود اپلیکیشن رسمی اندروید
 
-**Moghimi V2Ray · نسخه 2.0.10 Beta 103 · ARM64**  
-**Version Code: 4000103**
+**Moghimi V2Ray · نسخه 2.0.11 Beta · ARM64**  
+**Version Code: generated automatically by GitHub Actions**
 
 | دریافت | لینک |
 |---|---|
-| ⭐ دانلود مستقیم · Supabase | [دانلود APK نسخه ۲.۰.۱۰](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.10_arm64-v8a.apk) |
-| دانلود از GitHub | [دریافت APK از Release 103](https://github.com/MOGHIMI-IR/MOGHIMI-VPN/releases/download/moghimi-beta-103/MoghimiV2Ray_2.0.10_arm64-v8a.apk) |
+| ⭐ دانلود مستقیم · Supabase | [دانلود APK نسخه ۲.۰.۱۰](https://atrwhvyhopifugphfcpe.supabase.co/storage/v1/object/public/app-releases/MoghimiV2Ray_2.0.11_arm64-v8a.apk) |
+| دانلود از GitHub | [دریافت APK از Release 103](https://github.com/MOGHIMI-IR/MOGHIMI-VPN/releases) |
 | سوابق نسخه‌ها | [مشاهده همه Releases](https://github.com/MOGHIMI-IR/MOGHIMI-VPN/releases) |
 
 این فایل برای دستگاه‌های اندرویدی با معماری **ARM64 / arm64-v8a** است. روی iPhone نصب نمی‌شود.
