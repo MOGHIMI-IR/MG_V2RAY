@@ -415,3 +415,93 @@ a:hover .ui-icon,button:hover .ui-icon{transform:translateX(-2px)}
  .download-warning{font-size:13px;line-height:1.85;align-items:flex-start}
  .download-warning-text{padding:6px 8px}
 }
+
+
+/* Moghimi Studio alignment — app palette carried through the existing website.
+   These are additive overrides: all existing sections, copy and interactions stay intact. */
+:root{
+  --bg:#0b0c13;
+  --bg-deep:#080910;
+  --surface:#151827;
+  --surface-2:#1d2133;
+  --paper:#202438;
+  --ink:#f3f1fa;
+  --muted:#b5b4c6;
+  --muted-2:#8589a2;
+  --yellow:#b7a2ff;
+  --yellow-soft:rgba(183,162,255,.13);
+  --purple:#8fd3f4;
+  --purple-soft:rgba(143,211,244,.14);
+  --signal-mint:#83ddbb;
+  --line:rgba(213,218,245,.14);
+}
+.topbar{
+  background:rgba(11,12,19,.94);
+  border-bottom-color:rgba(183,162,255,.15);
+}
+.hero-aside{
+  background:
+    radial-gradient(ellipse at 92% 10%,rgba(143,211,244,.13),transparent 42%),
+    linear-gradient(145deg,#201d38 0%,#171a2a 56%,#111827 100%);
+  border-color:rgba(183,162,255,.25);
+}
+.hero-aside:after{
+  border-color:rgba(183,162,255,.20);
+  box-shadow:0 0 0 22px rgba(183,162,255,.045),0 0 0 48px rgba(143,211,244,.025);
+}
+.aside-pill{
+  background:rgba(183,162,255,.12);
+  color:#c8baff;
+}
+.aside-pill i{background:var(--signal-mint)}
+.eyebrow-dot{
+  background:var(--yellow);
+  box-shadow:0 0 0 5px var(--yellow-soft);
+}
+.header-action,.primary-button{
+  background:linear-gradient(105deg,#e1d9ff 0%,#b7a2ff 56%,#9b88ee 100%);
+  color:#181426;
+  box-shadow:0 8px 26px rgba(183,162,255,.12);
+}
+.header-action:hover,.primary-button:hover{
+  background:linear-gradient(105deg,#eeeaff 0%,#c7b9ff 56%,#aa9af5 100%);
+}
+.secondary-link{color:var(--purple)}
+.private-section{
+  background:
+    radial-gradient(ellipse at 8% 24%,rgba(183,162,255,.16),transparent 34%),
+    radial-gradient(ellipse at 92% 78%,rgba(143,211,244,.13),transparent 36%),
+    linear-gradient(118deg,#17182c 0%,#24203c 48%,#142437 100%);
+  border-color:rgba(183,162,255,.24);
+}
+.telegram-section{
+  background:
+    radial-gradient(ellipse at 6% 82%,rgba(131,221,187,.11),transparent 34%),
+    radial-gradient(ellipse at 92% 12%,rgba(143,211,244,.15),transparent 35%),
+    linear-gradient(125deg,#101827 0%,#211d38 54%,#102535 100%);
+  border-color:rgba(143,211,244,.24);
+}
+.configs-section{
+  background:
+    radial-gradient(ellipse at 8% 5%,rgba(183,162,255,.12),transparent 35%),
+    radial-gradient(ellipse at 94% 95%,rgba(143,211,244,.10),transparent 34%),
+    linear-gradient(135deg,#141827 0%,#1b2038 100%);
+}
+.active-configs-aside{
+  background:
+    radial-gradient(circle at 82% 16%,rgba(183,162,255,.13),transparent 34%),
+    radial-gradient(circle at 10% 90%,rgba(143,211,244,.12),transparent 34%),
+    linear-gradient(145deg,#101525,#111b2d);
+}
+.price-panel,.telegram-purchase-panel{
+  border-color:rgba(183,162,255,.28);
+  box-shadow:0 18px 44px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.035);
+}
+.download-warning-text{
+  border-color:rgba(183,162,255,.42);
+  border-inline-start-color:var(--yellow);
+  background:rgba(183,162,255,.055);
+}
+a:focus-visible,button:focus-visible{
+  outline-color:var(--signal-mint);
+}
