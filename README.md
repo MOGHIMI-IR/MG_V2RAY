@@ -28,7 +28,7 @@
 
 ## 📱 نسخهٔ آزمایشی iOS
 
-[مشاهده و دریافت بستهٔ بتای IPA در مخزن iOS](https://github.com/MOGHIMI-IR/MOGHIMI-IOS/releases)
+[مشاهدهٔ صفحهٔ انتشارهای بتای iOS؛ فایل IPA پس از موفقیت بیلد macOS در همین‌جا قرار می‌گیرد](https://github.com/MOGHIMI-IR/MOGHIMI-IOS/releases)
 
 **مهم:** خروجی فعلی IPA unsigned است؛ مستقیماً روی آیفون نصب نمی‌شود و پیش از نصب باید با حساب Apple Developer مالک برنامه، قابلیت Network Extension و provisioning profile معتبر امضا شود. جزئیات در [راهنمای امضا](https://github.com/MOGHIMI-IR/MOGHIMI-IOS/blob/main/SIGNING.md) آمده است.
 
